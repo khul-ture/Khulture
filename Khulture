@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khulture | Web3 Strategist & Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; }
+        .gradient-text { background: linear-gradient(90deg, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body class="font-sans antialiased">
+    <section class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+        <h1 class="text-6xl font-extrabold mb-4">I am <span class="gradient-text">Khulture</span></h1>
+        <p class="text-xl text-slate-400 max-w-2xl">
+            Aguda Believe Iyanuoluwa — Web3 Community Manager, Moderator, and Afro-Rave Visual Artist.
+        </p>
+        <div class="mt-8 flex gap-4">
+            <a href="#work" class="bg-sky-500 hover:bg-sky-600 px-8 py-3 rounded-full font-bold transition">View My Work</a>
+            <a href="mailto:your-email@example.com" class="border border-slate-700 hover:bg-slate-800 px-8 py-3 rounded-full font-bold transition">Contact Me</a>
+        </div>
+    </section>
+
+    <section id="work" class="py-20 px-6 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 border-b border-slate-800 pb-4">Web3 Ecosystem Building</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="p-6 bg-slate-800/50 rounded-2xl border border-slate-700">
+                <h3 class="text-xl font-bold text-sky-400">LuffyG1</h3>
+                <p class="text-slate-400 mt-2">Community Manager: Scaled the community from 0 to peak engagement through strategic shilling and organic growth.</p>
+            </div>
+            <div class="p-6 bg-slate-800/50 rounded-2xl border border-slate-700">
+                <h3 class="text-xl font-bold text-sky-400">Xara</h3>
+                <p class="text-slate-400 mt-2">Moderator: Managed high-volume discourse and maintained a healthy, safe community environment.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-slate-900/50 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">Creative Direction</h2>
+            <p class="text-slate-400 mb-10">Specializing in Afrobeat album covers, brand logos, and high-impact visual content.</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square bg-slate-800 rounded-lg flex items-center justify-center text-slate-500">Album Art</div>
+                <div class="aspect-square bg-slate-800 rounded-lg flex items-center justify-center text-slate-500">Logo Design</div>
+                <div class="aspect-square bg-slate-800 rounded-lg flex items-center justify-center text-slate-500">Visuals</div>
+                <div class="aspect-square bg-slate-800 rounded-lg flex items-center justify-center text-slate-500">Flyers</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 Khulture. Built for the Web3 Era.</p>
+    </footer>
+</body>
+</html>
